@@ -12,8 +12,7 @@ public class Principal {
         meuFilme.avalia(10);
         meuFilme.avalia(7);
 
-        System.out.println("Soma das avaliações: " + meuFilme.somaDasAvaliacoes);
-        System.out.println("Total de avaliações: " + meuFilme.totalDeAvaliacoes);
+        System.out.println("Total de avaliações: " + meuFilme.getTotalDeAvaliacoes());
         System.out.println("Média: " + meuFilme.calculaMedia());
     }
 }
