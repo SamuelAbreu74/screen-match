@@ -6,7 +6,14 @@ public class Principal {
         meuFilme.anoDeLancamento = 2006;
         meuFilme.duracaoEmMinutos = 180;
 
-        System.out.println(meuFilme.nome);
-        System.out.println(meuFilme.anoDeLancamento);
+        meuFilme.exibeFichaTecnica();
+        meuFilme.avalia(8);
+        meuFilme.avalia(6);
+        meuFilme.avalia(10);
+        meuFilme.avalia(7);
+
+        System.out.println("Soma das avaliações: " + meuFilme.somaDasAvaliacoes);
+        System.out.println("Total de avaliações: " + meuFilme.totalDeAvaliacoes);
+        System.out.println("Média: " + meuFilme.calculaMedia());
     }
 }
