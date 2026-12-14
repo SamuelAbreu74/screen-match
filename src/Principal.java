@@ -25,7 +25,9 @@ public class Principal {
         lost.setNome("Lost");
         lost.setAnoDeLancamento(2000);
         lost.setTemporadas(10);
-        lost.setEpisodiosPorTemporada(15);
-        lost.exibeFichaTecnica();
+        lost.setEpisodiosPorTemporada(10);
+        lost.setMinutosPorEpisodio(50);
+
+        System.out.println("Duração para maratonar Lost: " + lost.getDuracaoEmMinutos());
     }
 }
